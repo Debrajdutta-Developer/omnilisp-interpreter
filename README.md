@@ -1,5 +1,12 @@
 # OmniLisp Interpreter & Compiler
 
+OmniLisp is an experimental C11 Lisp interpreter and language-runtime project. It explores tokenization, parsing, tagged runtime objects, evaluation, lexical environments, garbage-collection concepts, and an interactive command-line interface.
+
+## Scope and limitations
+
+This is a learning and systems-programming prototype, not a production-grade language implementation. Supported syntax, macro behavior, garbage-collector roots, error recovery, and memory-safety properties must be checked against the current implementation and tests. Do not execute untrusted Lisp programs in a privileged environment.
+
+
 OmniLisp is a zero-dependency, production-grade Lisp interpreter and compiler written in pure C11. It is engineered specifically for systems programmers, compiler engineers, and students of functional programming models who wish to inspect the mechanics of lexical closures, garbage collection roots, dynamic tagged unions, tail-call optimization (TCO), and macro expansion without the noise of heavy external runtime libraries.
 
 ## Architecture
